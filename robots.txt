@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://santizartero.github.io/solarum-piso13/sitemap.xml
